@@ -1,0 +1,7 @@
+2026-07-01 23:38:59 | INFO | Job start
+2026-07-01 23:38:59 | INFO | Config loaded + validated (seed=42, window=5, version=v1)
+2026-07-01 23:38:59 | INFO | Rows loaded: 10000
+2026-07-01 23:38:59 | INFO | Rolling mean computed (window=5)
+2026-07-01 23:38:59 | INFO | Signal generated for 9996 rows (4 initial rows excluded due to insufficient window)
+2026-07-01 23:38:59 | INFO | Metrics summary: rows_processed=9996, signal_rate=0.4991, latency_ms=122
+2026-07-01 23:39:00 | INFO | Job end | status=success
